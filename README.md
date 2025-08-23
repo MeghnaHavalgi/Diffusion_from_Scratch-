@@ -57,10 +57,10 @@ Pure Static → [Remove Noise T times] → Generated Image
 - **Training Time:** ~6 hours 
 
 ### Qualitative Assessment
-- ✅ Clean, recognizable digits across all classes (0-9)
-- ✅ Diverse handwriting styles and stroke patterns  
-- ✅ No mode collapse or obvious artifacts
-- ✅ Smooth generation process from noise to clean images
+-  Clean, recognizable digits across all classes (0-9)
+-  Diverse handwriting styles and stroke patterns  
+-  No mode collapse or obvious artifacts
+-  Smooth generation process from noise to clean images
 
 
 
